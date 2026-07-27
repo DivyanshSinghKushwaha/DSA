@@ -1,0 +1,3 @@
+Hello!!
+This is an exapmle of file handling in C++.
+It's easier than it seems!!
